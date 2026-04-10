@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-bg: #0a0e17;
+  --color-brand-card: #151b27;
+  --color-brand-border: #2d3748;
+  --color-brand-primary: #3182ce;
+  --color-brand-success: #48bb78;
+  --color-brand-warning: #ed8936;
+  --color-brand-danger: #f56565;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-slate-200 antialiased;
+  }
+}
+
+.glass-effect {
+  @apply bg-brand-card/80 backdrop-blur-md border border-brand-border;
+}
+
+.status-dot {
+  @apply w-2 h-2 rounded-full inline-block mr-2;
+}
+
